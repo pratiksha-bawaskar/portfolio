@@ -65,7 +65,7 @@ const travelScreenshots = [
 
           <div className="project-content">
 
-            <h2>TalentLens AI</h2>
+            <h2>TalentLens</h2>
 
             <p>
               Recruiter-focused resume analysis and candidate ranking platform
