@@ -73,14 +73,14 @@ const travelScreenshots = [
             </p>
 
             <div className="project-buttons">
-
+{/* 
               <a
                 href="https://resume-ranking-frontend-kohf.onrender.com"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 Live Demo
-              </a>
+              </a> */}
 
               <a
                 href="https://github.com/pratiksha-bawaskar/talentlens-resume-analyzer"
@@ -135,13 +135,13 @@ const travelScreenshots = [
 
             <div className="project-buttons">
 
-              <a
+              {/* <a
                href="https://travel-guide-frontend-mv47.onrender.com"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 Live Demo
-              </a>
+              </a> */}
 
               <a
                 href="https://github.com/pratiksha-bawaskar/travel-guide-application"
