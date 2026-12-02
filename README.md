@@ -28,9 +28,9 @@ I also completed a System Developer Internship at Accenture, where I worked on e
 
 ## 🚀 Featured Projects
 
-### 1. TalentLens AI – Resume Analyzer & Candidate Ranking System
+### 1. TalentLens – Resume Analyzer & Candidate Ranking System
 
-An AI-based resume analysis and candidate ranking platform that matches resumes with job descriptions.
+A resume analysis and candidate ranking platform that matches resumes with job descriptions.
 
 **Tech Stack:**  
 Java | Spring Boot | Microservices | React | MySQL
@@ -45,7 +45,7 @@ Java | Spring Boot | Microservices | React | MySQL
 - REST APIs
 - Microservices architecture
 
-🔗 [GitHub Repository](https://github.com/pratiksha-bawaskar/smart-ai-resume-analyzer)
+🔗 [GitHub Repository](https://github.com/pratiksha-bawaskar/talentlens-resume-analyzer)
 
 ---
 
@@ -120,6 +120,11 @@ Worked on enterprise-level workflow automation using SAP ABAP and assisted with 
 
 ## 📫 Connect With Me
 
+📧 [Email](bawaskarpratiksha8@gmail.com)
+
 🌐 [Portfolio](https://pratikshab-portfolio.netlify.app/)
 
 💻 [GitHub](https://github.com/pratiksha-bawaskar)
+
+🔗 [LinkedIn](https://linkedin.com/in/pratiksha-bawaskar8)
+
