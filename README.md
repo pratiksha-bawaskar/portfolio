@@ -1,130 +1,136 @@
-# Pratiksha Bawaskar – Personal Portfolio
+# 👩‍💻 Pratiksha Bawaskar – Personal Portfolio
 
-Welcome to my personal portfolio website.
+Welcome to my personal portfolio!
 
-I am a Computer Science & Engineering graduate and Java Backend Developer with hands-on experience in Java, Spring Boot, REST APIs, Microservices, MySQL, React, and Docker.
+I am a **Computer Science and Engineering graduate and Java Backend Developer** interested in building backend applications and full-stack solutions using Java, Spring Boot, REST APIs, and modern web technologies.
 
 ## 🌐 Live Portfolio
 
-👉 [Visit My Portfolio](https://pratikshab-portfolio.netlify.app/)
+[Visit My Portfolio](https://pratikshab-portfolio.netlify.app/)
 
 ## 👩‍💻 About Me
 
-I am a Java Backend Developer passionate about building scalable backend applications and full-stack solutions.
+I am a Java Backend Developer with hands-on experience in developing REST APIs and full-stack applications.
 
-My technical interests include:
+I enjoy building practical projects, learning new technologies, and improving my problem-solving and development skills.
 
-- Java
-- Spring Boot
-- REST APIs
-- Microservices
-- Hibernate / JPA
-- MySQL
-- React
-- Docker
-- Git & GitHub
-
-I also completed a System Developer Internship at Accenture, where I worked on enterprise-level workflow automation using SAP ABAP.
+I also completed a **System Developer Internship at Accenture**, where I worked on enterprise-level workflow automation using SAP ABAP.
 
 ## 🚀 Featured Projects
 
-### 1. TalentLens – Resume Analyzer & Candidate Ranking System
+### 1. TalentLens – Resume Analyzer
 
-A resume analysis and candidate ranking platform that matches resumes with job descriptions.
+A full-stack resume analyzer application developed using Java, Spring Boot, React, and MySQL, with a microservices-based architecture.
 
-**Tech Stack:**  
-Java | Spring Boot | Microservices | React | MySQL
+**Tech Stack:**
+
+Java | Spring Boot | React | MySQL | Microservices | REST APIs
+
+**Project Highlights:**
+
+- Resume analyzer application workflow
+- Candidate-related data management
+- REST API integration
+- Microservices-based application architecture
+- React-based user interface
+- Backend services developed using Spring Boot
+
+[GitHub Repository](https://github.com/pratiksha-bawaskar/talentlens-resume-analyzer)
+
+---
+
+### 2. Multilingual Travel Guide Application
+
+A full-stack travel guide application that helps users explore tourist destinations, search and filter places, view destination details, submit reviews, and manage favourite places.
+
+**Tech Stack:**
+
+React | Vite | JavaScript | Java | Spring Boot | REST APIs | MySQL | i18next
 
 **Key Features:**
 
-- Resume parsing and analysis
-- Skill extraction
-- ATS-style scoring
-- Candidate ranking
-- Job description matching
-- REST APIs
-- Microservices architecture
+- Browse and explore tourist destinations
+- Search places by name or location
+- Filter destinations by category
+- View detailed information about places
+- User registration and login
+- Add and view reviews
+- Manage favourite places
+- English, Hindi, and Marathi language support
+- Responsive user interface
 
-🔗 [GitHub Repository](https://github.com/pratiksha-bawaskar/talentlens-resume-analyzer)
+[GitHub Repository](https://github.com/pratiksha-bawaskar/travel-guide-application)
 
----
-
-### 2. Travel Guide – Multilingual Travel Application
-
-A multilingual travel guide application built to help users explore travel destinations and access travel information.
-
-**Tech Stack:**  
-React | JavaScript | REST APIs
-
-**Features:**
-
-- Multilingual travel information
-- Responsive React interface
-- Reusable components
-- API integration
-- Destination exploration
-
-🔗 [GitHub Repository](https://github.com/pratiksha-bawaskar/travel-guide-application)
-
-🌐 [Live Demo](https://travel-guide-frontend-mv47.onrender.com/)
+[Live Demo](https://travel-guide-frontend-mv47.onrender.com/)
 
 ---
 
-### 3. Employee Management System
+## 📚 Additional Project
 
-A backend application for managing employee records using REST APIs and layered architecture.
+### Employee Management System
 
-**Tech Stack:**  
+A Java-based backend application for managing employee records using REST APIs and a layered architecture.
+
+**Tech Stack:**
+
 Java | Spring Boot | Hibernate | MySQL
 
-**Features:**
+**Key Features:**
 
+- Employee record management
 - CRUD operations
-- REST APIs
+- REST API development
 - Controller-Service-Repository architecture
 - MySQL database integration
-- API testing with Postman
+- API testing using Postman
 
-🔗 [GitHub Repository](https://github.com/pratiksha-bawaskar/Employee_Management_System)
+[GitHub Repository](https://github.com/pratiksha-bawaskar/Employee_Management_System)
 
-## 🛠️ Skills
+## 🛠️ Technical Skills
 
-**Languages:**  
+**Programming Languages:**
+
 Java, SQL, JavaScript
 
-**Backend:**  
-Spring Boot, Spring Framework, REST APIs, Hibernate, JPA, Microservices
+**Backend Technologies:**
 
-**Frontend:**  
-React, HTML, CSS
+Java, Spring Boot, Spring Framework, REST APIs, Hibernate, JPA, Microservices
 
-**Database:**  
+**Frontend Technologies:**
+
+React.js, HTML, CSS
+
+**Databases:**
+
 MySQL, Oracle
 
-**Tools:**  
+**Tools:**
+
 Git, GitHub, Postman, Docker
 
 ## 🎓 Education
 
-**B.E. Computer Science & Engineering**  
-Mauli College of Engineering & Technology  
-CGPA: 8.42/10  
-2024
+**B.E. – Computer Science and Engineering**
 
-## 💼 Experience
+Mauli College of Engineering & Technology
 
-**System Developer Intern – Accenture**  
-Apr 2025 – Aug 2025
+CGPA: 8.42/10
 
-Worked on enterprise-level workflow automation using SAP ABAP and assisted with backend logic debugging and data query handling.
+Graduation Year: 2024
+
+## 💼 Professional Experience
+
+**System Developer Intern – Accenture**
+
+April 2025 – August 2025
+
+- Worked on enterprise-level workflow automation using SAP ABAP.
+- Gained exposure to enterprise development workflows.
+- Assisted with backend logic debugging and data query handling.
 
 ## 📫 Connect With Me
 
-📧 **Email:** bawaskarpratiksha8@gmail.com
-
-🌐 [Portfolio](https://pratikshab-portfolio.netlify.app/)
-
-💻 [GitHub](https://github.com/pratiksha-bawaskar)
-
-🔗 [LinkedIn](https://linkedin.com/in/pratiksha-bawaskar8)
-
+- **Email:** bawaskarpratiksha8@gmail.com
+- **GitHub:** [View My GitHub Profile](https://github.com/pratiksha-bawaskar)
+- **LinkedIn:** [Connect With Me](https://linkedin.com/in/pratiksha-bawaskar8)
+- **Portfolio:** [Visit My Portfolio](https://pratikshab-portfolio.netlify.app/)
