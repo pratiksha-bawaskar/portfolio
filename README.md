@@ -61,8 +61,6 @@ React | Vite | JavaScript | Java | Spring Boot | REST APIs | MySQL | i18next
 
 [GitHub Repository](https://github.com/pratiksha-bawaskar/travel-guide-application)
 
-[Live Demo](https://travel-guide-frontend-mv47.onrender.com/)
-
 ---
 
 ## 📚 Additional Project
