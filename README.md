@@ -120,7 +120,7 @@ Worked on enterprise-level workflow automation using SAP ABAP and assisted with 
 
 ## 📫 Connect With Me
 
-📧 [Email](bawaskarpratiksha8@gmail.com)
+📧 **Email:** bawaskarpratiksha8@gmail.com
 
 🌐 [Portfolio](https://pratikshab-portfolio.netlify.app/)
 
